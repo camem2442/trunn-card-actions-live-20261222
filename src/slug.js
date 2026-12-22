@@ -5,3 +5,8 @@ function slugify(value) {
 }
 
 module.exports = { slugify };
+
+function normalize(value) {
+  return slugify(value);
+}
+module.exports.normalize = normalize;
